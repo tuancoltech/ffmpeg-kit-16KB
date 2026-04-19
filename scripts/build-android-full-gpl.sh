@@ -27,7 +27,7 @@ if [[ ! -d "${ANDROID_SDK_ROOT}" ]]; then
   exit 1
 fi
 
-RECOMMENDED_NDK="${ANDROID_SDK_ROOT}/ndk/25.2.9519653"
+RECOMMENDED_NDK="${ANDROID_SDK_ROOT}/ndk/28.2.13676358"
 
 if [[ -z "${ANDROID_NDK_ROOT:-}" ]]; then
   export ANDROID_NDK_ROOT="${RECOMMENDED_NDK}"
@@ -47,7 +47,7 @@ fi
 
 if [[ ! -x "${ANDROID_NDK_ROOT}/build/ndk-build" ]]; then
   echo "NDK internal build tool is not executable: ${ANDROID_NDK_ROOT}/build/ndk-build"
-  echo "Use stable NDK 25.2.9519653 or fix file permission."
+  echo "Use stable NDK 28.2.13676358 or fix file permission."
   exit 1
 fi
 

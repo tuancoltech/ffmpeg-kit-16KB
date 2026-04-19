@@ -4,7 +4,7 @@ This document defines the repeatable steps to build `ffmpeg-kit.aar` on macOS.
 
 ## Stable NDK Version
 
-Use Android NDK `25.2.9519653` for this build.
+Use Android NDK `28.2.13676358` for this build.
 
 ## Step 1 (Required): One-Command Build
 
@@ -33,7 +33,7 @@ The exact build command executed by the helper script is:
 - Recommended NDK path:
 
 ```bash
-$ANDROID_SDK_ROOT/ndk/25.2.9519653
+$ANDROID_SDK_ROOT/ndk/28.2.13676358
 ```
 
 - If you set a different `ANDROID_NDK_ROOT`, the helper script warns and continues.
