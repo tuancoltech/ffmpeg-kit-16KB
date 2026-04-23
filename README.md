@@ -1,3 +1,14 @@
+## What's New in This Fork
+
+| Change | Detail |
+|--------|--------|
+| **NDK upgraded to r28** (`28.2.13676358`) | Older NDK versions (r23/r25) could patch most libraries for 16KB page alignment, but `libc++_shared.so` remained misaligned — causing crashes on Android 15 (API 35) devices with 16KB page size. NDK r28 ships a fully 16KB-aligned `libc++_shared.so`, closing that gap. |
+| **One-click macOS build script** | `./scripts/build-android-full-gpl.sh` auto-installs dependencies, validates the NDK path, and produces the final `ffmpeg-kit.aar`. See [`docs/android-build-macos.md`](docs/android-build-macos.md) for details. |
+
+> **TL;DR** — This is the only known build of ffmpeg-kit that is fully 16KB page-size safe on Android 15+, including `libc++_shared.so`.
+
+---
+
 # 16KB Page Size Update
 This fork only aims to make ffmpeg-kit compatible with new android versions (API 35) which request all binaries to be rebuilt.
 Google request developers to build new with new r27 and r28 ndk but ffmpeg-kit has its own NDK compatibility table which supports only upto r25.</p>
